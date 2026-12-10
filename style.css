@@ -1,0 +1,343 @@
+@font-face {
+    font-family: 'Poppins';
+    src: url('fonts/Poppins-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #327E95;
+    margin: 0;
+    padding: 0;
+    background-color: #eef0dd;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+a:link {
+    text-decoration: none;
+}
+
+.nav-button {
+    color:#ffff;
+}
+
+nav {
+    height: 90px;
+    width: 100%;
+    top: 0;
+    margin: 1px auto 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    background-color: #A7DBCD;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    font-size: 1.4rem;
+}
+
+.nls {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    font-weight: bold;
+}
+
+.about-section {
+    background-color: #fbffec;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 30px;
+    box-sizing: border-box;
+    width: calc(100% - 40px);
+    margin: 20px auto;
+    max-width: 1323px;
+    min-height: 630px;
+    padding: 2rem;
+    border: 2px solid #eef0dd;
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-content {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    width: 66.667%;
+    height: auto;
+    min-height: 500px;
+    min-width: 0;
+    box-sizing: border-box;
+    text-align: left;
+    align-self: center;
+    justify-content: space-between;
+}
+
+.about-content h1,
+.about-content h2 {
+    margin: 0 0 1rem;
+    color: #327E95;
+    font-size: clamp(1.8rem, 2.5vw, 2.1rem);
+    line-height: 1.2;
+}
+
+.about-content p {
+    margin: 0;
+    color: #4d7882;
+    font-size: clamp(1.1rem, 1.7vw, 1.4rem);
+    line-height: 1.5;
+}
+
+.main {
+    padding: 20px;
+    background-color: #fbffec;
+    display: flex;
+    flex-direction: column;
+}
+
+.pfp-container {
+    display: flex;
+    flex: 0 0 32%;
+    height: 500px;
+    width: 32%;
+    max-width: 450px;
+    min-width: 0;
+    box-sizing: border-box;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.pfp {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 40px;
+}
+
+.about-actions .button img {
+    display: block;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    align-self: center;
+}
+
+.skills-and-interest {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 2rem;
+    width: 100%;
+    max-width: 1323px;
+    margin: 0 auto;
+    padding: 2rem;
+    box-sizing: border-box;
+    text-align: justify;
+}
+
+.skills-box,
+.interests-box {
+    flex: 1;
+    min-width: 0;
+    background-color: #fbffec;
+    text-align: justify;
+    border: 2px solid #eef0dd;
+    transition: all 0.3s;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+
+.skills-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.projects-header {
+    padding: 2rem 1rem 0;
+    text-align: center;
+}
+
+.projects-container {
+    padding: 1rem 2rem 3rem;
+}
+
+.projects-container article {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.project {
+    min-width: 0;
+    padding: 1.25rem;
+    border: 1px solid #d5dfc2;
+    background-color: #fbffec;
+    box-shadow: 0 4px 12px rgb(35 72 62 / 8%);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgb(35 72 62 / 14%);
+}
+
+.project iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+.project h2 {
+    margin: 1rem 0 0.5rem;
+    color: #327E95;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.project p {
+    margin: 0;
+    color: #327E95;
+}
+
+.certificates-container {
+    padding: 2rem 1rem 3rem;
+    text-align: center;
+    box-sizing: border-box;
+    background-color: #fbffec;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #327E95;
+    text-align: center;
+}
+
+.certificates {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    max-width: 1323px;
+    margin: 0 auto;
+    padding: 2rem;
+    box-sizing: border-box;
+    text-align: justify;
+}
+
+.ielts-certificate {
+    width: 150px;
+    text-align: center;
+}
+
+.ielts-certificate img {
+    display: block;
+    width: 100%;
+    height: 270px;
+    object-fit: contain;
+    margin-top: -5rem;
+}
+
+.ielts-certificate h5 {
+    margin-top: -4rem;
+}
+
+@media (max-width: 800px) {
+    .about-section {
+        width: calc(100% - 32px);
+        min-height: 0;
+        height: auto;
+        flex-direction: column;
+        padding: 1.25rem;
+        overflow: visible;
+    }
+
+    .about-content {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        align-self: stretch;
+    }
+
+    .skills-and-interest {
+        flex-direction: column;
+        padding: 1.25rem;
+    }
+
+    .projects-container {
+        padding-right: 1rem;
+        padding-left: 1rem;
+    }
+
+    .pfp-container {
+        flex-basis: 180px;
+        width: 180px;
+        height: 180px;
+        max-width: 100%;
+    }
+
+    .nav-links {
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 400px) {
+    nav {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 0.85rem;
+    }
+
+    .about-section {
+        width: calc(100% - 24px);
+        margin: 12px auto;
+    }
+
+    .skills-and-interest {
+        gap: 1rem;
+        padding: 12px;
+    }
+
+    .skills-box,
+    .interests-box {
+        padding: 1.25rem;
+    }
+}
